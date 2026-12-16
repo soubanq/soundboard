@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "Man United relegation chance out of 100; next 3 fixtures with difficulty and expected points; gap to safety, position, games left",
+  "asked": "",
+  "theme": true,
+  "build": "pingpong",
+  "things": ["league table with the drop line", "stadium scoreboard", "match ticket stub", "trapdoor", "danger meter", "red home shirt"],
+  "ideas": [
+    {"name": "Drop line table", "body": "deep red ground, white ink; a slice of the table rows 15-20 with a bright line above 18th", "holds": "big % at top, table slice shows gap to safety, fixtures as rows", "detail": "no crest, no badges", "own": true, "ground": "#B3121B #FFFFFF #F2C14E #1A1A1A, dark #7A0C12", "type": "default", "rows": "opponent, H/A, date, difficulty dot, xPts", "fit": 5, "calm": false},
+    {"name": "Danger arc", "body": "black ground, a half arc from green to red with a needle", "holds": "needle angle is the % chance, fixtures below as 3 chips", "detail": "no gradient glow", "own": false, "ground": "#141414 #E8E8E8 #DA291C #FBE122, dark same", "type": "rounded", "rows": "chip: opponent abbreviation, difficulty color, xPts", "fit": 4, "calm": false},
+    {"name": "Ticket stubs", "body": "off-white tickets with a red perforated edge on a red ground", "holds": "each stub is a fixture with xPts; hero % on the header", "detail": "no stadium photo", "own": true, "ground": "#C8102E #FFF8F0 #1C1C1C, dark #5A0A14", "type": "default", "rows": "ticket stub per fixture", "fit": 3, "calm": false},
+    {"name": "Plain card", "body": "white card, black ink, red only on the % and difficulty marks", "holds": "% hero left, fixture rows right", "detail": "no theme picture", "own": false, "ground": "#FFFFFF #111111 #C8102E, dark #1C1C1E", "type": "default", "rows": "opponent, date, difficulty bar, xPts", "fit": 4, "calm": true}
+  ]
+}
